@@ -282,6 +282,57 @@ th:nth-child(7), td:nth-child(7){ width:36px; }
 }
 
 
+.title-text2{
+    display:flex;
+    flex-direction:column;   /* ทำให้ขึ้นบรรทัดใหม่ */
+    line-height:1.2;
+}
+
+.main-title2{
+    font-size:28px;
+}
+
+.sub-title2{
+    font-size:12px;          /* ตัวเล็ก */
+    color:#1b50b3;           /* เขียวหม่น ดูไม่แสบตา */
+    opacity:0.9;
+    text-decoration:none;   /* ตัดเส้นใต้ */
+    transition:all 0.2s ease;
+	text-shadow:0 0 6px rgba(182,255,74,0.6);
+}
+
+.sub-title2:hover{
+    color:#4a89ff;          /* เขียวสว่างขึ้นตอนเอาเมาส์ชี้ */
+    text-shadow:0 0 6px rgba(182,255,74,0.6);
+}
+
+@keyframes fbGlow {
+    0% {
+        color:#4c8df5;
+        text-shadow:0 0 4px rgba(76,141,245,0.3);
+        opacity:0.75;
+    }
+    50% {
+        color:#1877F2;
+        text-shadow:
+            0 0 6px rgba(24,119,242,0.8),
+            0 0 12px rgba(24,119,242,0.6);
+        opacity:1;
+    }
+    100% {
+        color:#4c8df5;
+        text-shadow:0 0 4px rgba(76,141,245,0.3);
+        opacity:0.75;
+    }
+}
+
+.sub-title2{
+    font-size:12px;
+    text-decoration:none;
+    animation:fbGlow 2.2s infinite;
+    display:inline-block;
+}
+
 </style>
 </head>
 <body>
@@ -317,7 +368,12 @@ th:nth-child(7), td:nth-child(7){ width:36px; }
 
   <img src="https://img5.pic.in.th/file/secure-sv1/028b617469362f314f.png" alt="icon-right" class="title-icon">
 </h1>
-
+    <a href="https://www.divine-pride.net/"
+   class="sub-title"
+   target="_blank"
+   rel="noopener">
+    หาข้อมูลไอเทม,ราคาคลิกที่นี้ Divine Pride (⚠️อย่าลืมเลือก thRO classic ให้ตรงกับเซิฟที่เล่น)
+</a>
 	
 
 
